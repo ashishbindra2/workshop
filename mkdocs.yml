@@ -76,7 +76,8 @@ nav:
       - Interview Theory: interview-questions/interview-theory.md
       - Interview Practical: interview-questions/interview-pratical.md
       - Coding Questions: interview-questions/coding.md
-      - infosis: interview-questions/infosis-interview.md
+      - companies: interview-questions/companies-interview.md
+      - Radis: interview-questions/DB.md
       - MCQ 1: interview-questions/Python_MCQ.md
       - Important : interview-questions/important.md
       - String : interview-questions/string.md
